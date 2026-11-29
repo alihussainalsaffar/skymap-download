@@ -1,0 +1,189 @@
+{
+  "about": "Data for Sky Lens. Planet orbits are the Keplerian elements of the JPL table 'Approximate Positions of the Planets' (E. M. Standish, valid 1800-2050, J2000 ecliptic): [a (AU), e, I (deg), L (deg), longitude of perihelion (deg), longitude of ascending node (deg)] and their rates per Julian century. Star positions are J2000 right ascension (h:m:s) and declination (d:m:s) from the Yale Bright Star Catalogue (5th ed.) as listed by SIMBAD. Masses and diameters come from the NASA Planetary Fact Sheet.",
+  "sources": [
+    "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+    "http://tdc-www.harvard.edu/catalogs/bsc5.html",
+    "https://simbad.cds.unistra.fr/simbad/",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "earth": {
+    "elements": [1.00000261, 0.01671123, -0.00001531, 100.46457166, 102.93768193, 0.0],
+    "rates": [0.00000562, -0.00004392, -0.01294668, 35999.37244981, 0.32327364, 0.0]
+  },
+  "sun": {
+    "id": "sun",
+    "name": "Sun",
+    "type": "Star",
+    "color": "#FFD54A",
+    "magnitude": -26.7,
+    "description": "The star at the centre of our solar system. Its light takes about 8 minutes to reach Earth. Never look at it directly.",
+    "facts": [["Mass", "1.989 × 10³⁰ kg"], ["Diameter", "1,392,700 km"], ["Surface", "about 5,500 °C"]]
+  },
+  "moon": {
+    "id": "moon",
+    "name": "Moon",
+    "type": "Natural satellite",
+    "color": "#E6E6E6",
+    "magnitude": -12.7,
+    "description": "Earth's only natural satellite. It goes around Earth every 27.3 days, and the part we see lit changes with its position relative to the Sun.",
+    "facts": [["Mass", "7.35 × 10²² kg"], ["Diameter", "3,475 km"], ["Orbit", "27.3 days"]]
+  },
+  "planets": [
+    {
+      "id": "mercury", "name": "Mercury", "type": "Planet", "color": "#B9B2A8", "magnitude": 0.0,
+      "description": "The smallest planet and the closest to the Sun. It is always near the Sun in our sky, so look for it just after sunset or before sunrise.",
+      "facts": [["Mass", "3.30 × 10²³ kg"], ["Diameter", "4,879 km"], ["Year", "88 days"]],
+      "elements": [0.38709927, 0.20563593, 7.00497902, 252.25032350, 77.45779628, 48.33076593],
+      "rates": [0.00000037, 0.00001906, -0.00594749, 149472.67411175, 0.16047689, -0.12534081]
+    },
+    {
+      "id": "venus", "name": "Venus", "type": "Planet", "color": "#F5E6B8", "magnitude": -4.2,
+      "description": "The brightest planet, often called the morning or evening star. Its thick clouds trap heat, making it the hottest planet.",
+      "facts": [["Mass", "4.87 × 10²⁴ kg"], ["Diameter", "12,104 km"], ["Year", "225 days"]],
+      "elements": [0.72333566, 0.00677672, 3.39467605, 181.97909950, 131.60246718, 76.67984255],
+      "rates": [0.00000390, -0.00004107, -0.00078890, 58517.81538729, 0.00268329, -0.27769418]
+    },
+    {
+      "id": "mars", "name": "Mars", "type": "Planet", "color": "#E2663E", "magnitude": 0.7,
+      "description": "The red planet. Iron oxide (rust) in its soil gives it its colour. It has two small moons, Phobos and Deimos.",
+      "facts": [["Mass", "6.42 × 10²³ kg"], ["Diameter", "6,792 km"], ["Year", "687 days"]],
+      "elements": [1.52371034, 0.09339410, 1.84969142, -4.55343205, -23.94362959, 49.55953891],
+      "rates": [0.00001847, 0.00007882, -0.00813131, 19140.30268499, 0.44441088, -0.29257343]
+    },
+    {
+      "id": "jupiter", "name": "Jupiter", "type": "Planet", "color": "#E6CBA0", "magnitude": -2.2,
+      "description": "The largest planet, a gas giant more than twice as massive as all the other planets together. Its Great Red Spot is a storm bigger than Earth.",
+      "facts": [["Mass", "1.898 × 10²⁷ kg"], ["Diameter", "142,984 km"], ["Year", "11.9 years"]],
+      "elements": [5.20288700, 0.04838624, 1.30439695, 34.39644051, 14.72847983, 100.47390909],
+      "rates": [-0.00011607, -0.00013253, -0.00183714, 3034.74612775, 0.21252668, 0.20469106]
+    },
+    {
+      "id": "saturn", "name": "Saturn", "type": "Planet", "color": "#EAD58C", "magnitude": 0.6,
+      "description": "The ringed planet. Its rings are made of ice and rock, and it is light enough that it would float in a big enough bath of water.",
+      "facts": [["Mass", "5.68 × 10²⁶ kg"], ["Diameter", "120,536 km"], ["Year", "29.4 years"]],
+      "elements": [9.53667594, 0.05386179, 2.48599187, 49.95424423, 92.59887831, 113.66242448],
+      "rates": [-0.00125060, -0.00050991, 0.00193609, 1222.49362201, -0.41897216, -0.28867794]
+    },
+    {
+      "id": "uranus", "name": "Uranus", "type": "Planet", "color": "#93DCE4", "magnitude": 5.7,
+      "description": "An ice giant that spins on its side, tilted about 98 degrees. It is at the edge of what the naked eye can see.",
+      "facts": [["Mass", "8.68 × 10²⁵ kg"], ["Diameter", "51,118 km"], ["Year", "84 years"]],
+      "elements": [19.18916464, 0.04725744, 0.77263783, 313.23810451, 170.95427630, 74.01692503],
+      "rates": [-0.00196176, -0.00004397, -0.00242939, 428.48202785, 0.40805281, 0.04240589]
+    },
+    {
+      "id": "neptune", "name": "Neptune", "type": "Planet", "color": "#6C8CFF", "magnitude": 7.8,
+      "description": "The farthest planet from the Sun, with the fastest winds in the solar system. You need binoculars or a telescope to see it.",
+      "facts": [["Mass", "1.02 × 10²⁶ kg"], ["Diameter", "49,528 km"], ["Year", "165 years"]],
+      "elements": [30.06992276, 0.00859048, 1.77004347, -55.12002969, 44.96476227, 131.78422574],
+      "rates": [0.00026291, 0.00005105, 0.00035372, 218.45945325, -0.32241464, -0.00508664]
+    }
+  ],
+  "stars": [
+    {"id": "betelgeuse", "name": "Betelgeuse", "ra": "05:55:10.3", "dec": "+07:24:25", "mag": 0.5, "color": "#FFB07A", "description": "A red supergiant, Orion's shoulder. It is so big that it would reach past Mars if it replaced the Sun."},
+    {"id": "rigel", "name": "Rigel", "ra": "05:14:32.3", "dec": "-08:12:06", "mag": 0.13, "color": "#C8DAFF", "description": "A blue-white supergiant, Orion's foot and the brightest star in the constellation."},
+    {"id": "bellatrix", "name": "Bellatrix", "ra": "05:25:07.9", "dec": "+06:20:59", "mag": 1.64, "color": "#D2E0FF"},
+    {"id": "saiph", "name": "Saiph", "ra": "05:47:45.4", "dec": "-09:40:11", "mag": 2.06, "color": "#D2E0FF"},
+    {"id": "alnitak", "name": "Alnitak", "ra": "05:40:45.5", "dec": "-01:56:34", "mag": 1.77, "color": "#D2E0FF"},
+    {"id": "alnilam", "name": "Alnilam", "ra": "05:36:12.8", "dec": "-01:12:07", "mag": 1.69, "color": "#D2E0FF"},
+    {"id": "mintaka", "name": "Mintaka", "ra": "05:32:00.4", "dec": "-00:17:57", "mag": 2.23, "color": "#D2E0FF"},
+    {"id": "meissa", "name": "Meissa", "ra": "05:35:08.3", "dec": "+09:56:03", "mag": 3.33},
+
+    {"id": "dubhe", "name": "Dubhe", "ra": "11:03:43.7", "dec": "+61:45:03", "mag": 1.79, "color": "#FFD9A8", "description": "One of the two pointer stars of the Big Dipper. Follow the line from Merak through Dubhe to find Polaris."},
+    {"id": "merak", "name": "Merak", "ra": "11:01:50.5", "dec": "+56:22:57", "mag": 2.37},
+    {"id": "phecda", "name": "Phecda", "ra": "11:53:49.8", "dec": "+53:41:41", "mag": 2.44},
+    {"id": "megrez", "name": "Megrez", "ra": "12:15:25.6", "dec": "+57:01:57", "mag": 3.31},
+    {"id": "alioth", "name": "Alioth", "ra": "12:54:01.7", "dec": "+55:57:35", "mag": 1.77},
+    {"id": "mizar", "name": "Mizar", "ra": "13:23:55.5", "dec": "+54:55:31", "mag": 2.23},
+    {"id": "alkaid", "name": "Alkaid", "ra": "13:47:32.4", "dec": "+49:18:48", "mag": 1.86},
+
+    {"id": "caph", "name": "Caph", "ra": "00:09:10.7", "dec": "+59:08:59", "mag": 2.27},
+    {"id": "schedar", "name": "Schedar", "ra": "00:40:30.4", "dec": "+56:32:14", "mag": 2.24, "color": "#FFD2A0"},
+    {"id": "navi", "name": "Navi", "ra": "00:56:42.5", "dec": "+60:43:00", "mag": 2.47},
+    {"id": "ruchbah", "name": "Ruchbah", "ra": "01:25:49.0", "dec": "+60:14:07", "mag": 2.68},
+    {"id": "segin", "name": "Segin", "ra": "01:54:23.7", "dec": "+63:40:12", "mag": 3.37},
+
+    {"id": "antares", "name": "Antares", "ra": "16:29:24.5", "dec": "-26:25:55", "mag": 1.06, "color": "#FF8A66", "description": "A red supergiant, the heart of the Scorpion. Its name means 'rival of Mars' because of its red colour."},
+    {"id": "acrab", "name": "Acrab", "ra": "16:05:26.2", "dec": "-19:48:19", "mag": 2.62},
+    {"id": "dschubba", "name": "Dschubba", "ra": "16:00:20.0", "dec": "-22:37:18", "mag": 2.29},
+    {"id": "fang", "name": "Fang", "ra": "15:58:51.1", "dec": "-26:06:51", "mag": 2.89},
+    {"id": "alniyat", "name": "Alniyat", "ra": "16:21:11.3", "dec": "-25:35:34", "mag": 2.88},
+    {"id": "paikauhale", "name": "Paikauhale", "ra": "16:35:53.0", "dec": "-28:12:58", "mag": 2.82},
+    {"id": "larawag", "name": "Larawag", "ra": "16:50:09.8", "dec": "-34:17:36", "mag": 2.29},
+    {"id": "mu1sco", "name": "Xamidimura", "ra": "16:51:52.2", "dec": "-38:02:51", "mag": 3.0},
+    {"id": "zeta2sco", "name": "Zeta Scorpii", "ra": "16:54:35.0", "dec": "-42:21:41", "mag": 3.62},
+    {"id": "etasco", "name": "Eta Scorpii", "ra": "17:12:09.2", "dec": "-43:14:21", "mag": 3.32},
+    {"id": "sargas", "name": "Sargas", "ra": "17:37:19.1", "dec": "-42:59:52", "mag": 1.86},
+    {"id": "iota1sco", "name": "Iota Scorpii", "ra": "17:47:35.1", "dec": "-40:07:37", "mag": 2.99},
+    {"id": "girtab", "name": "Girtab", "ra": "17:42:29.3", "dec": "-39:01:48", "mag": 2.39},
+    {"id": "shaula", "name": "Shaula", "ra": "17:33:36.5", "dec": "-37:06:14", "mag": 1.62},
+    {"id": "lesath", "name": "Lesath", "ra": "17:30:45.8", "dec": "-37:17:45", "mag": 2.69},
+
+    {"id": "deneb", "name": "Deneb", "ra": "20:41:25.9", "dec": "+45:16:49", "mag": 1.25, "color": "#E6EEFF", "description": "The tail of the Swan and one corner of the Summer Triangle, with Vega and Altair. It is one of the most luminous stars we can see."},
+    {"id": "sadr", "name": "Sadr", "ra": "20:22:13.7", "dec": "+40:15:24", "mag": 2.23},
+    {"id": "albireo", "name": "Albireo", "ra": "19:30:43.3", "dec": "+27:57:35", "mag": 3.05, "color": "#FFD8A0", "description": "The Swan's head. In a small telescope it splits into a gold and a blue star."},
+    {"id": "gienah", "name": "Gienah", "ra": "20:46:12.7", "dec": "+33:58:13", "mag": 2.48},
+    {"id": "fawaris", "name": "Fawaris", "ra": "19:44:58.5", "dec": "+45:07:51", "mag": 2.87},
+
+    {"id": "regulus", "name": "Regulus", "ra": "10:08:22.3", "dec": "+11:58:02", "mag": 1.35, "color": "#D6E2FF", "description": "The heart of the Lion and the bottom of the 'Sickle'. It sits almost exactly on the path of the Sun, so the Moon often passes in front of it."},
+    {"id": "denebola", "name": "Denebola", "ra": "11:49:03.6", "dec": "+14:34:19", "mag": 2.14},
+    {"id": "algieba", "name": "Algieba", "ra": "10:19:58.4", "dec": "+19:50:29", "mag": 2.08, "color": "#FFD8A0"},
+    {"id": "zosma", "name": "Zosma", "ra": "11:14:06.5", "dec": "+20:31:25", "mag": 2.56},
+    {"id": "chertan", "name": "Chertan", "ra": "11:14:14.4", "dec": "+15:25:46", "mag": 3.33},
+    {"id": "etaleo", "name": "Eta Leonis", "ra": "10:07:19.9", "dec": "+16:45:45", "mag": 3.48},
+    {"id": "adhafera", "name": "Adhafera", "ra": "10:16:41.4", "dec": "+23:25:02", "mag": 3.44},
+    {"id": "rasalas", "name": "Rasalas", "ra": "09:52:45.8", "dec": "+26:00:25", "mag": 3.88},
+    {"id": "epsleo", "name": "Ras Elased", "ra": "09:45:51.1", "dec": "+23:46:27", "mag": 2.98},
+
+    {"id": "sirius", "name": "Sirius", "ra": "06:45:08.9", "dec": "-16:42:58", "mag": -1.46, "color": "#DCE8FF", "description": "The brightest star in the night sky, in Canis Major. It is only 8.6 light years away."},
+    {"id": "canopus", "name": "Canopus", "ra": "06:23:57.1", "dec": "-52:41:45", "mag": -0.74, "description": "The second brightest star. From Bahrain it only rises a little above the southern horizon in winter."},
+    {"id": "rigilkent", "name": "Rigil Kentaurus", "ra": "14:39:36.5", "dec": "-60:50:02", "mag": -0.27, "color": "#FFF2D0", "description": "Alpha Centauri, the closest star system to the Sun, 4.4 light years away."},
+    {"id": "arcturus", "name": "Arcturus", "ra": "14:15:39.7", "dec": "+19:10:57", "mag": -0.05, "color": "#FFC48A", "description": "An orange giant and the brightest star north of the celestial equator. 'Arc to Arcturus' from the handle of the Big Dipper."},
+    {"id": "vega", "name": "Vega", "ra": "18:36:56.3", "dec": "+38:47:01", "mag": 0.03, "color": "#D6E2FF", "description": "A blue-white star in Lyra and a corner of the Summer Triangle."},
+    {"id": "capella", "name": "Capella", "ra": "05:16:41.4", "dec": "+45:59:53", "mag": 0.08, "color": "#FFF0C8"},
+    {"id": "procyon", "name": "Procyon", "ra": "07:39:18.1", "dec": "+05:13:30", "mag": 0.34},
+    {"id": "achernar", "name": "Achernar", "ra": "01:37:42.8", "dec": "-57:14:12", "mag": 0.46, "color": "#D2E0FF"},
+    {"id": "hadar", "name": "Hadar", "ra": "14:03:49.4", "dec": "-60:22:23", "mag": 0.61, "color": "#D2E0FF"},
+    {"id": "altair", "name": "Altair", "ra": "19:50:47.0", "dec": "+08:52:06", "mag": 0.76, "description": "A fast-spinning star in Aquila and a corner of the Summer Triangle."},
+    {"id": "acrux", "name": "Acrux", "ra": "12:26:35.9", "dec": "-63:05:57", "mag": 0.76, "color": "#D2E0FF"},
+    {"id": "aldebaran", "name": "Aldebaran", "ra": "04:35:55.2", "dec": "+16:30:33", "mag": 0.86, "color": "#FFB27A", "description": "The orange eye of Taurus the Bull."},
+    {"id": "spica", "name": "Spica", "ra": "13:25:11.6", "dec": "-11:09:41", "mag": 0.97, "color": "#C8DAFF"},
+    {"id": "pollux", "name": "Pollux", "ra": "07:45:18.9", "dec": "+28:01:34", "mag": 1.14, "color": "#FFD8A0"},
+    {"id": "fomalhaut", "name": "Fomalhaut", "ra": "22:57:39.0", "dec": "-29:37:20", "mag": 1.16},
+    {"id": "mimosa", "name": "Mimosa", "ra": "12:47:43.3", "dec": "-59:41:19", "mag": 1.25, "color": "#D2E0FF"},
+    {"id": "castor", "name": "Castor", "ra": "07:34:36.0", "dec": "+31:53:18", "mag": 1.58},
+    {"id": "polaris", "name": "Polaris", "ra": "02:31:49.1", "dec": "+89:15:51", "mag": 1.98, "color": "#FFF4D6", "description": "The North Star. It stays almost still while the whole sky turns around it, so it always shows where north is."}
+  ],
+  "constellations": [
+    {
+      "id": "orion", "name": "Orion",
+      "description": "The Hunter. Easy to find by the three stars of his belt. Best seen on winter evenings, from December to March.",
+      "lines": [["meissa", "betelgeuse"], ["meissa", "bellatrix"], ["betelgeuse", "bellatrix"], ["betelgeuse", "alnitak"], ["bellatrix", "mintaka"], ["alnitak", "alnilam"], ["alnilam", "mintaka"], ["alnitak", "saiph"], ["mintaka", "rigel"], ["saiph", "rigel"]]
+    },
+    {
+      "id": "ursamajor", "name": "Ursa Major",
+      "description": "The Great Bear. Its seven brightest stars make the Big Dipper, and its two front stars point to Polaris, the North Star.",
+      "lines": [["dubhe", "merak"], ["merak", "phecda"], ["phecda", "megrez"], ["megrez", "dubhe"], ["megrez", "alioth"], ["alioth", "mizar"], ["mizar", "alkaid"]]
+    },
+    {
+      "id": "cassiopeia", "name": "Cassiopeia",
+      "description": "The Queen, shaped like a W. It sits on the other side of Polaris from the Big Dipper, so one of the two is always up.",
+      "lines": [["caph", "schedar"], ["schedar", "navi"], ["navi", "ruchbah"], ["ruchbah", "segin"]]
+    },
+    {
+      "id": "scorpius", "name": "Scorpius",
+      "description": "The Scorpion, a summer constellation with a long curved tail. The red star Antares is its heart.",
+      "lines": [["acrab", "dschubba"], ["dschubba", "fang"], ["dschubba", "alniyat"], ["alniyat", "antares"], ["antares", "paikauhale"], ["paikauhale", "larawag"], ["larawag", "mu1sco"], ["mu1sco", "zeta2sco"], ["zeta2sco", "etasco"], ["etasco", "sargas"], ["sargas", "iota1sco"], ["iota1sco", "girtab"], ["girtab", "shaula"], ["shaula", "lesath"]]
+    },
+    {
+      "id": "cygnus", "name": "Cygnus",
+      "description": "The Swan, also called the Northern Cross. It flies along the Milky Way, and its brightest star Deneb is part of the Summer Triangle.",
+      "lines": [["deneb", "sadr"], ["sadr", "fawaris"], ["sadr", "gienah"], ["sadr", "albireo"]]
+    },
+    {
+      "id": "leo", "name": "Leo",
+      "description": "The Lion. Its head is a backwards question mark called the Sickle, ending at Regulus. Best seen in spring.",
+      "lines": [["regulus", "etaleo"], ["etaleo", "algieba"], ["algieba", "adhafera"], ["adhafera", "rasalas"], ["rasalas", "epsleo"], ["algieba", "zosma"], ["zosma", "denebola"], ["denebola", "chertan"], ["chertan", "regulus"], ["zosma", "chertan"]]
+    }
+  ]
+}
